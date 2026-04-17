@@ -1,0 +1,76 @@
+.wrapper{
+    width: 100%;
+}
+
+.container{
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+main{
+    margin: 0;
+}
+
+header {
+    background-color: #806868;
+    height: 60px;
+}
+/*-----БАНЕР-----*/
+
+.baner {
+    height: 820px;
+    background: url(../img/Baner.png) no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.h2B{
+    font-size: 72px;
+    font-style: bold;
+    /*font-family: ;*/
+    margin-left: 150px;
+}
+
+.textB{
+    font-size: 20px;
+    margin-left: 150px;
+
+}
+
+.butB{
+    border: none;
+    background-color: #EE4F3C;
+    color: #fff;
+    height: 56px;
+    width: 382;
+    font-weight: 600;
+    font-size: 24px;
+    padding: 13px 56px 15px 56px;
+    border-radius: 15px;
+    margin-left: 150px;
+}
+.section2{
+    background-color: rgb(179, 203, 224);
+}
+.section3{
+    background-color: rgb(127, 161, 190);
+}
+.section4{
+    background-color: rgb(127, 135, 143);
+}
+.section5{
+    background-color: rgb(50, 75, 97);
+}
+.section6{
+    background-color: rgb(92, 162, 223);
+}
+.section7{
+    background-color: rgb(56, 98, 134);
+}
+footer{
+    background-color: rgb(28, 29, 66);
+}
